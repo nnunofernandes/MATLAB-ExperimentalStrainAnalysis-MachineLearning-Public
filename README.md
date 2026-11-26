@@ -1,0 +1,2 @@
+# MATLAB-ExperimentalStrainAnalysis-DataProcessingTechniques-Public
+MATLAB exercises for Experimental Stress Analysis and Structural Health Monitoring. Explore simulated beam measurements, select stable load plateaus, extract strain features, fit a linear load–strain baseline, and compare small decision trees on held-out tests. Includes three Live Scripts, corresponding MATLAB files, and CSV data for classroom use.
